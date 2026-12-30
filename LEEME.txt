@@ -1,0 +1,10 @@
+LACROUX — Website V3
+
+Open index.html after extracting the ZIP. Five pages share style.css and assets. The legal notice is accessible from every footer, not from the primary navigation. All four existing headers and main content are unchanged. The disclaimer text is a draft in English and requires jurisdiction-specific legal review before publication; no regulatory compliance is certified.
+
+Reference material for general risk topics (not a legal compliance determination):
+https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CustomerAdvisory_MustKnowForex.html
+https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/fraudadv_tradingsystem.html
+https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-56
+
+Audit: Chromium rendered each page at 1440 and 390 CSS pixels with embedded local resources because browser navigation is restricted in this environment. The audit verified local file targets, in-page legal anchors, dimensions, image loading and pixel equality of original headers and main content. Live external links and cross-browser navigation were not tested. See audit.json and previews/.
